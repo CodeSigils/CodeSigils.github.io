@@ -52,11 +52,29 @@ normal mode** unless a step says otherwise. `SPC` means Space, `RET`
 means Enter and `C-c C-d` means hold Ctrl while pressing c and then d.
 An uppercase letter takes Shift. The keys marked **custom** are mine.
 
+<figure class="image-wrapper">
+  <a href="/assets/images/doom-markdown/01-reference-link.png">
+    <img src="/assets/images/doom-markdown/01-reference-link.png"
+         alt="Doom Emacs showing review.md with the ripgrep link, two unchecked tasks, a Bash command and a review table."
+         width="1648" height="1050" decoding="async" />
+  </a>
+  <figcaption>The link on line 5 points to the address on line 24. Select any screenshot to see it at full size.</figcaption>
+</figure>
+
 ### How to find a command you half remember
 
 Press `SPC m` and wait for the menu. Add `i` and pause again. You've
 narrowed the choices to things you can insert. Press `C-g` to back out.
 This is how I'd learn the tables below, one prefix at a time.
+
+<figure class="image-wrapper">
+  <a href="/assets/images/doom-markdown/02-insert-menu.png">
+    <img src="/assets/images/doom-markdown/02-insert-menu.png"
+         alt="The which-key panel below the note lists Markdown insertion commands under SPC m i."
+         width="1648" height="1050" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>Look for lowercase <code>c</code> and uppercase <code>C</code> in the second column. One inserts inline code and the other creates a fenced block.</figcaption>
+</figure>
 
 | Keys | What to look for |
 | --- | --- |
@@ -113,6 +131,15 @@ Put the cursor on **Search options** and press `TAB`. The paragraph and
 checklist fold away. Press `TAB` again to cycle visibility. For a longer
 note, press `SPC s i`, type `Review log` and press Enter. That takes you
 to the heading even if the same words appear throughout the prose.
+
+<figure class="image-wrapper">
+  <a href="/assets/images/doom-markdown/05-heading-navigation.png">
+    <img src="/assets/images/doom-markdown/05-heading-navigation.png"
+         alt="Consult Imenu lists Searching my notes and its three sections in the minibuffer."
+         width="1648" height="1050" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>After <code>SPC s i</code>, the last entry takes you straight to the review table.</figcaption>
+</figure>
 
 | Keys | Navigation |
 | --- | --- |
@@ -278,6 +305,15 @@ the list while it's open.
 | `#ripgrep -g *.md -g !archive/**` | Drop the old note from the search. |
 | `#ripgrep -g *.md -g !archive/**#GUIDE.md` | Keep only matches containing the guide's filename. |
 
+<figure class="image-wrapper">
+  <a href="/assets/images/doom-markdown/03-ripgrep-results.png">
+    <img src="/assets/images/doom-markdown/03-ripgrep-results.png"
+         alt="Vertico groups four ripgrep matches by file, one in archive/old.md and three in review.md."
+         width="1648" height="1050" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>The first query still includes the archive. The numbers before each match are line numbers in that file.</figcaption>
+</figure>
+
 That second `#` is the part I find most useful. The text between the
 two separators goes to ripgrep. Consult filters the returned candidates
 with the text after the second separator. I can erase `GUIDE.md` and
@@ -290,6 +326,21 @@ try a different filter without asking ripgrep to scan the directory again.
 3. If you visited the definition, press `C-c C-d` there. You're back at
    the sentence that cites the guide. Now you can judge whether the link
    belongs in that sentence.
+
+<figure class="image-wrapper">
+  <a href="/assets/images/doom-markdown/04-minibuffer-preview.png">
+    <img src="/assets/images/doom-markdown/04-minibuffer-preview.png"
+         alt="One match remains in the minibuffer and the editor highlights the guide URL on line 24."
+         width="1648" height="1050" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>With <code>C-SPC</code> I can read the definition while the search stays open.</figcaption>
+</figure>
+
+**Watch the round trip** in an [animated PNG](/assets/images/doom-markdown/ripgrep-walkthrough.png)
+or [GIF](/assets/images/doom-markdown/ripgrep-walkthrough.gif).
+Both play once in 14 seconds. Watch the match count fall from four to
+three to one, then follow the cursor from the definition on line 24
+back to the sentence on line 5.
 
 I like this combination when reviewing a draft. I can start with a
 filename, read the sentence that uses it and correct the link with
