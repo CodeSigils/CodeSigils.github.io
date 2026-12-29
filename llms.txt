@@ -25,6 +25,7 @@ When working with this Zensical blog repository, use the [zensical skill](https:
 
 ## Key Articles
 
+- [Markdown Delights in Doom Emacs](docs/Linux/markdown-delights-in-doom-emacs.md): Reviewing reference links, wrapping wide tables, and changing a ruler shortcut in a running editor
 - [When an AI Agent Signs Your Commits](docs/AI/Agent-Work/when-an-ai-signs-your-commits.md): Removing non-consensual AI attribution from git history
 - [What Keeps an Awesome List Honest](docs/AI/Agent-Work/agent-maintained-awesome-list.md): Governance, validation, and freshness for curated lists
 - [When the Instructions Keep Repeating](docs/AI/Agent-Work/when-the-instructions-keep-repeating.md): Turning repeated agent instructions into system rules
