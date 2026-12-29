@@ -327,20 +327,26 @@ try a different filter without asking ripgrep to scan the directory again.
    the sentence that cites the guide. Now you can judge whether the link
    belongs in that sentence.
 
-<figure class="image-wrapper">
+<figure class="image-wrapper" id="ripgrep-walkthrough">
+  <search-walkthrough data-src="/assets/images/doom-markdown/ripgrep-walkthrough.png">
   <a href="/assets/images/doom-markdown/04-minibuffer-preview.png">
     <img src="/assets/images/doom-markdown/04-minibuffer-preview.png"
          alt="One match remains in the minibuffer and the editor highlights the guide URL on line 24."
          width="1648" height="1050" loading="lazy" decoding="async" />
   </a>
+  <br>
+  <button type="button" class="md-button" hidden>Play walkthrough</button>
+  <button type="button" class="md-button" hidden>Show still</button>
+  </search-walkthrough>
   <figcaption>With <code>C-SPC</code> I can read the definition while the search stays open.</figcaption>
 </figure>
+<script type="module" src="/javascripts/search-walkthrough.js"></script>
 
-**Watch the round trip** in an [animated PNG](/assets/images/doom-markdown/ripgrep-walkthrough.png)
+Watch the match count fall from four to three to one, then follow the
+cursor from the definition on line 24 back to the sentence on line 5.
+Open the 14-second walkthrough at full size as an
+[animated PNG](/assets/images/doom-markdown/ripgrep-walkthrough.png)
 or [GIF](/assets/images/doom-markdown/ripgrep-walkthrough.gif).
-Both play once in 14 seconds. Watch the match count fall from four to
-three to one, then follow the cursor from the definition on line 24
-back to the sentence on line 5.
 
 I like this combination when reviewing a draft. I can start with a
 filename, read the sentence that uses it and correct the link with
